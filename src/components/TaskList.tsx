@@ -60,7 +60,7 @@ export function TaskList({ tasks, onToggleTask, onDeleteTask, onScheduleTask }: 
           </TabsContent>
           <TabsContent value="upcoming">
             {renderTaskList(upcomingTasks, "No upcoming tasks. Time to plan!")}
-          </"TabsContent>
+          </TabsContent>
           <TabsContent value="past">
             {renderTaskList(pastTasks, "No overdue tasks. You're all caught up!")}
           </TabsContent>
